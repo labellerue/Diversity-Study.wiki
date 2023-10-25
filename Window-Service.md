@@ -31,12 +31,31 @@
 > 3. CMD에서 NSSM 실행파일 위치로 이동.
 > 4. CMD에서 NSSM 실행 명령어 입력 : nssm.exe install <서비스명>
 > 5. UI창에 정보 입력<br>
-> Path : node 실행파일 위치<br>
+> Path : 실행파일 위치<br>
 > Startup directory : 서비스할 프로젝트 경로<br>
 > Argument : node가 실행할 파일<br>
 > Service name : 등록할 서비스명<br>
-> 예시 )<br>
+> 예시 ) nodejs 웹 애플리케이션 배포<br>
 > ![nssm](https://github.com/labellerue/Diversity-Study/assets/43876995/b84a05a3-8ecf-4f11-938a-fcfeb3bd9fe5)
 > 6. Install service 실행
 > 7. 서비스가 등록되었는지 서비스 앱에서 확인
-> 8. 서비스 삭제하는 명령어 : nssm.exe remove <서비스명>
+
+### 명령어
+> // 서비스 등록<br>
+> nssm.exe install<서비스명><br>
+> nssm install \<servicename> \<program> \[\<arguments>]
+>
+> // 서비스 시작<br>
+> nssm start <servicename>
+>
+> // 서비스 중지<br>
+> nssm stop <servicename>
+>
+> // 서비스명 수정<br>
+> nssm.exe edit<서비스명>
+>
+> // 서비스 상태 확인<br>
+> nssm status <servicename>
+>
+> // 서비스 삭제<br>
+> nssm.exe remove <서비스명>
