@@ -25,7 +25,18 @@
 : Non Sucking Service Manager<br>
 : 실행중인 서비스를 모니터링하고 중지되면 다시 시작함.
 
-1. NSSM 다운로드
-2. 위치 이동
-3. 실행 명령어
-4. 확인
+### 서비스 등록 방법
+> 1. NSSM 다운로드 : http://nssm.cc/download
+> 2. NSSM 설치 위치 : C:\Program Files
+> 3. CMD에서 NSSM 실행파일 위치로 이동.
+> 4. CMD에서 NSSM 실행 명령어 입력 : nssm.exe install <서비스명>
+> 5. UI창에 정보 입력<br>
+> Path : node 실행파일 위치<br>
+> Startup directory : 서비스할 프로젝트 경로<br>
+> Argument : node가 실행할 파일<br>
+> Service name : 등록할 서비스명<br>
+> 예시 )<br>
+> ![nssm](https://github.com/labellerue/Diversity-Study/assets/43876995/b84a05a3-8ecf-4f11-938a-fcfeb3bd9fe5)
+> 6. Install service 실행
+> 7. 서비스가 등록되었는지 서비스 앱에서 확인
+> 8. 서비스 삭제하는 명령어 : nssm.exe remove <서비스명>
